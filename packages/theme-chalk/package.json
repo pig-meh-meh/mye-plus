@@ -1,0 +1,11 @@
+{
+  "name": "@mye-plus/theme-chalk",
+  "version": "1.0.0",
+  "description": "MyE Plus 组件样式",
+  "main": "index.ts",
+  "type": "module",
+  "scripts": {},
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

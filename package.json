@@ -1,0 +1,22 @@
+{
+  "name": "mye-plus",
+  "version": "1.0.0",
+  "description": "MyE Plus 组件库",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm -C examples dev",
+    "build": "pnpm -C examples build",
+    "preview": "pnpm -C examples preview"
+  },
+  "devDependencies": {
+    "@vue/tsconfig": "^0.9.1",
+    "sass": "^1.80.0",
+    "typescript": "^5.9.3",
+    "vue": "^3.5.40"
+  },
+  "dependencies": {
+    "@mye-plus/components": "workspace:*",
+    "@mye-plus/theme-chalk": "workspace:*",
+    "@mye-plus/utils": "workspace:*"
+  }
+}

@@ -1,0 +1,16 @@
+import "./assets/main.css";
+
+import { createApp } from "vue";
+import App from "./App.vue";
+import router from "./router";
+
+// 引入组件
+import DuyiButton from "@mye-plus/components/button";
+
+const app = createApp(App);
+
+// 注册组件
+app.use(DuyiButton);
+app.use(router);
+
+app.mount("#app");
