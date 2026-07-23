@@ -6,12 +6,19 @@
   "scripts": {
     "dev": "pnpm -C examples dev",
     "build": "pnpm -C examples build",
-    "preview": "pnpm -C examples preview"
+    "preview": "pnpm -C examples preview",
+    "test": "pnpm -C packages/components test"
   },
   "devDependencies": {
+    "@tsconfig/node18": "^18.2.6",
+    "@vitejs/plugin-vue": "^4.6.2",
+    "@vue/test-utils": "^2.4.11",
     "@vue/tsconfig": "^0.9.1",
+    "jsdom": "^22.0.0",
     "sass": "^1.80.0",
     "typescript": "^5.9.3",
+    "vite": "^4.5.14",
+    "vitest": "^3.0.9",
     "vue": "^3.5.40"
   },
   "dependencies": {
