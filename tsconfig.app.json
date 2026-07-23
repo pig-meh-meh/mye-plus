@@ -1,14 +1,19 @@
 {
   "extends": "@vue/tsconfig/tsconfig.dom.json",
-  "include": ["packages/components/**/*.ts", "packages/components/**/*.vue"],
-  "exclude": ["src/**/__tests__/*"],
+  "include": [
+    "packages/components/**/*.ts",
+    "packages/components/**/*.vue",
+    "vue-shim.d.ts"
+  ],
+  "exclude": ["packages/components/**/test/**"],
   "compilerOptions": {
     "composite": true,
     "moduleResolution": "bundler",
+    "declaration": true, // add this line开启类型声明生成
     "paths": {
       "@/*": ["./src/*"]
-    },
+    }
     // 如果暂时无法升级，可以临时屏蔽警告
-    "ignoreDeprecations": "6.0"
+    // "ignoreDeprecations": "6.0"
   }
 }
