@@ -6,7 +6,7 @@ export const cardProps = {
   // 卡片的宽度
   width: {
     type: Number,
-    default: 0,
+    default: undefined,
   },
   // 卡片图片资源链接
   imgSrc: {
